@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "csvtidy"
+version = "0.1.0"
+description = "Clean, merge, filter, and summarize CSV files from the command line. No pandas."
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [{ name = "Surya Thakur" }]
+keywords = ["csv", "cleaning", "automation", "cli", "data"]
+dependencies = []
+
+[project.scripts]
+csvtidy = "csvtidy.cli:main"
+
+[tool.setuptools]
+packages = ["csvtidy"]
