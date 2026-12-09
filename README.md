@@ -10,7 +10,7 @@ No pandas, no third-party dependencies. Python 3.9+. Windows, macOS, Linux.
 ## Install
 
 ```bash
-git clone https://github.com/<your-username>/csvtidy.git
+git clone https://github.com/SuryaThakur999/csvtidy.git
 cd csvtidy
 pip install -e .
 ```
